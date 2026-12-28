@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <MemorySafetyRulesVersion>2</MemorySafetyRulesVersion>
+    <TargetFrameworks>$(_MauiDotNetTfm)</TargetFrameworks>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <NoWarn>0169</NoWarn>
+  </PropertyGroup>
+
+</Project>
