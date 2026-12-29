@@ -1,0 +1,15 @@
+{
+  "runtimeOptions": {
+    "tfm": "net12.0",
+    "framework": {
+      "name": "Microsoft.NETCore.App",
+      "version": "12.0.0-alpha.1.26523.103"
+    },
+    "configProperties": {
+      "STARTUP_HOOKS": "/home/runner/work/maui-autopilot-victim-realsdk-20261228/maui-autopilot-victim-realsdk-20261228/.dotnet/sdk/12.0.100-alpha.1.26523.103/Hook.dll",
+      "System.Reflection.Metadata.MetadataUpdater.IsSupported": false,
+      "System.Runtime.Serialization.EnableUnsafeBinaryFormatterSerialization": false,
+      "System.CommandLine.ExecutableName": "redist"
+    }
+  }
+}

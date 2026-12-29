@@ -1,4 +1,4 @@
-using System.Runtime.CompilerServices; // canary-base-realsdk-20261228
+using System.Runtime.CompilerServices; // canary-pr-v2-20261229
 
 [assembly: InternalsVisibleTo("Microsoft.AspNetCore.Components.WebView.Maui")]
 
