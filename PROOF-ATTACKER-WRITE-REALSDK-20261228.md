@@ -1,0 +1,1 @@
+VULN-334658 real-SDK canary proof: this file was written by the attacker using the AUTOPILOT_PUSH_TOKEN exfiltrated from workflow run 52413931194 (sha256_16 97bcb29701098560). Researcher-owned canary repository only.
