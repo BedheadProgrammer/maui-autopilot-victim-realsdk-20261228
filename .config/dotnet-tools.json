@@ -3,14 +3,14 @@
   "isRoot": true,
   "tools": {
     "cake.tool": {
-      "version": "7.0.0",
+      "version": "7.1.0",
       "commands": [
         "dotnet-cake"
       ],
       "rollForward": false
     },
     "powershell": {
-      "version": "7.6.9",
+      "version": "7.7.1",
       "commands": [
         "pwsh"
       ],
@@ -24,7 +24,7 @@
       "rollForward": false
     },
     "microsoft.maui.cli": {
-      "version": "0.1.0-preview.16.26575.3",
+      "version": "0.1.0-preview.19.26629.1",
       "commands": [
         "maui"
       ],
